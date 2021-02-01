@@ -1,4 +1,3 @@
-**Wiki: How to create an AVISO+ account**
 
 To access the data from the AVISO+ website, users must first create an AVISO+ account.
 
